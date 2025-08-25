@@ -1,0 +1,122 @@
+h1{
+    color:red;
+    text-align: center;
+    text-decoration: red underline;
+    /* can also keep colours for underline,overline n all */
+} 
+
+p{
+    color:aqua;
+}
+
+h2{
+    color:rgb(119, 200, 173);
+    text-decoration: overline;
+}
+
+h3{
+    color:#ee00ff;
+    text-decoration:line-through;
+}
+button{
+    color:brown;
+    background-color: bisque;
+    /* we can also set the background colour for the button: */
+    /* changing the display property of button from inline to block; */
+    display: block;
+}
+
+body{
+    background-color: rgba(255, 255, 255, 0.573);
+}
+/* --------------------------------------------------------------------------------------------------------------------------- */
+
+/* Now will learn about diff selectors: 1) Universal selector: * mark with curly braces:will make changes for the whole page */
+
+/* *{
+    color:blueviolet;
+} */
+
+/* 2) Element selector which we studied above: */
+
+h1{
+    color:blue;
+    font-weight: bolder;
+    font-family: 'Times New Roman';
+    font-size: 60px;
+    text-transform: uppercase;
+    border-style: dashed;
+    border-width: 2px;
+    
+}
+
+/* 3) ID selector: Jus give sm random name after ID: abcd in html file and then use that id name here */
+
+#IDSelector{
+    color:blueviolet;
+    font-weight: bold;
+    font-size: medium;
+    text-transform: capitalize;
+}
+
+#HelloIdSelector{
+    color:darkgreen;
+    font-weight: normal;
+    text-transform: lowercase;
+}
+
+/* using myclass selector to give same property to multiple elements. */
+
+.myClass{
+    color:chocolate;
+    font-weight: lighter;
+    font-family:"Segoe UI";
+    border: 2px solid blue;
+    border-radius: 50%;
+    height: 70px;
+    width: 100px;
+    padding:1px 2px 4px 10px;
+}
+
+p{
+    /* text-align: right;
+    text-align: left; */
+    text-align: center;
+    font-weight: 200;
+    line-height: 20px;
+
+}
+
+a{
+    text-decoration: none;
+}
+
+div{
+    height: 70px;
+    width: 100px;
+    
+    color: rgb(170, 127, 255);
+    border-width: 2px;
+    border-style:solid;
+    border-color: black;
+    border-radius: 5px; 
+    padding-left: 5px;
+    padding-right: 2px;
+    padding-top: 15px;
+    padding-bottom: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 10px;
+    margin-right:5px;
+    background-color: aqua;
+    /* display property:from block property to inline property of div */
+    /* display: inline; */
+    /* none will remove the element from the page. */
+    /* display:none; */
+    display:inline-block; 
+    visibility: hidden;
+}
+
+h4{
+    color:rgba(255, 0, 0, 1)
+}
